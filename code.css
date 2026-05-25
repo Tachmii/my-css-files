@@ -1,0 +1,37 @@
+@import url("https://raw.githubusercontent.com/ed-main/ed-main.github.io/master/cssfiles/main_code_1.css");
+@import url("https://raw.githubusercontent.com/ed-main/ed-main.github.io/master/cssfiles/main_code_2.css");
+@import url("https://raw.githubusercontent.com/ed-main/ed-main.github.io/master/cssfiles/main_code_3.css");
+@import url("https://raw.githubusercontent.com/ed-main/ed-main.github.io/master/cssfiles/main_code_4mob.css");
+body:after {
+  background-image: url(https://i.ibb.co/DfpC8v76/cb840bf43931952ab0ecfa9978a86b9c3b65287d0a705ad8d67e5bc9dd424f32-1.jpg);
+}
+@media screen and (min-width: 1px) {
+  html:root {
+    --white-color: 226, 236, 241;
+    --light-color: 166, 178, 183;
+    --dark-color: 136, 154, 160;
+    --bright-color: 155, 199, 202;
+    --dull-color: 97, 109, 111;
+    --input-color: 70, 76, 78;
+    --hover-bottoms-1: 15, 18, 21;
+    --buttoms-color: 28, 33, 39;
+    --hover-buttoms-2: 156, 98, 25;
+    --very-high-rating: 75, 83, 86;
+    --high-rating: 53, 60, 66;
+    --average-rating: 37, 43, 49;
+    --small-rating: 27, 33, 39;
+    --time-filled: 44, 53, 60;
+    --time-empty: 24, 27, 29;
+    --anime-inprocess: 69, 146, 76;
+    --anime-complete: 41, 107, 47;
+    --manga-inprocess: 189, 15, 86;
+    --manga-complete: 153, 0, 62;
+    --hover-color: 99, 167, 12;
+    --shadows-color: 86, 90, 86;
+    --block-color: 36, 41, 43;
+    --menu-back: 5, 8, 12;
+    --nick-cover: 55, 101, 45;
+    --popup-color: 29, 34, 36;
+    --hundred: 1;
+  }
+}
